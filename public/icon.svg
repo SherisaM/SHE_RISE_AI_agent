@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SHE RISE AI">
+  <rect width="512" height="512" fill="#0E5A54"/>
+  <!-- Safe-zone centered rising sun + voice wave lotus -->
+  <g transform="translate(256 266)">
+    <!-- Sun rays -->
+    <g stroke="#FAF8F2" stroke-width="14" stroke-linecap="round">
+      <line x1="0" y1="-118" x2="0" y2="-88"/>
+      <line x1="-58" y1="-102" x2="-44" y2="-76"/>
+      <line x1="58" y1="-102" x2="44" y2="-76"/>
+      <line x1="-100" y1="-60" x2="-74" y2="-45"/>
+      <line x1="100" y1="-60" x2="74" y2="-45"/>
+    </g>
+    <!-- Sun half-disc -->
+    <path d="M -54 -6 A 54 54 0 0 1 54 -6 L 0 26 Z" fill="#E5A230" stroke="#FAF8F2" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Left voice wave arcs (ivory) -->
+    <path d="M -126 14 C -126 78 -72 114 -16 114" fill="none" stroke="#FAF8F2" stroke-width="16" stroke-linecap="round"/>
+    <path d="M -92 14 C -92 58 -56 84 -16 84" fill="none" stroke="#FAF8F2" stroke-width="16" stroke-linecap="round"/>
+    <path d="M -58 14 C -58 38 -38 56 -16 56" fill="none" stroke="#FAF8F2" stroke-width="16" stroke-linecap="round"/>
+    <!-- Right voice wave arcs (marigold gold) -->
+    <path d="M 126 14 C 126 78 72 114 16 114" fill="none" stroke="#E5A230" stroke-width="16" stroke-linecap="round"/>
+    <path d="M 92 14 C 92 58 56 84 16 84" fill="none" stroke="#E5A230" stroke-width="16" stroke-linecap="round"/>
+    <path d="M 58 14 C 58 38 38 56 16 56" fill="none" stroke="#E5A230" stroke-width="16" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "SHE RISE AI",
+  "description": "Your Voice, Your Skills, Your Future — A bilingual Telugu-first AI voice assistant PWA helping rural women learn skills, read documents, and access verified opportunities.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

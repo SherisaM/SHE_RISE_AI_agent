@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --color-canvas: #F7F9F8;
+  --color-surface: #FFFFFF;
+  --color-ink: #14231F;
+  --color-ink-muted: #4A5D57;
+  --color-line: #DDE5E2;
+  --color-teal-brand: #0E5A54;
+  --color-teal-brand-hover: #0A4540;
+  --color-teal-tint: #EBF4F2;
+  --color-ochre: #C87D16;
+  --color-ochre-tint: #FDF5E6;
+  --color-alert: #B42318;
+  --color-alert-tint: #FEF2F2;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid #0E5A54;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@keyframes voiceWave {
+  0%, 100% {
+    transform: scaleY(0.35);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.animate-wave-1 {
+  animation: voiceWave 0.9s ease-in-out infinite;
+}
+.animate-wave-2 {
+  animation: voiceWave 0.9s ease-in-out 0.15s infinite;
+}
+.animate-wave-3 {
+  animation: voiceWave 0.9s ease-in-out 0.3s infinite;
+}
+.animate-wave-4 {
+  animation: voiceWave 0.9s ease-in-out 0.45s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wave-1,
+  .animate-wave-2,
+  .animate-wave-3,
+  .animate-wave-4 {
+    animation: none;
+    transform: scaleY(0.75);
+  }
+}
